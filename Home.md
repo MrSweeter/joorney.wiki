@@ -12,5 +12,5 @@ Welcome to the vigilant-potato wiki!
 
 ## UI
 
--   [Options](.//Options)
+-   [Options](./Options)
 -   [Action](./Action)
