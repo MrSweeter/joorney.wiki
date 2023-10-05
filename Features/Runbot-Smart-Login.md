@@ -6,4 +6,4 @@ Impersonate default users on runbot (admin, demo, portal)
 
 Admin-Debug login button on runbot.odoo.com
 
-<img src="../wiki/Assets/runbot_admin_debug_login.png.png" />
+<img src="../wiki/Assets/runbot_admin_debug_login.png" />
