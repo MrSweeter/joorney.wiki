@@ -10,6 +10,11 @@ Welcome to the vigilant-potato wiki!
 -   [Awesome Style](./Awesome-Style)
 -   [Unfocus App](./Unfocus-App)
 
+## Limited Features
+
+-   [Runbot/Admin-Debug Login](./Runbot-Smart-Login)
+-   [Runbot/Impersonate Login](./Runbot-Smart-Login)
+
 ## UI
 
 -   [Options](./Options)
